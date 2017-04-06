@@ -17,13 +17,14 @@
 * Comment on Suggestions
 * Upvote user suggestions
 
-(Home Page - Upon first visit, Top-commitment Post Habit Request will appear and ask for a response)
+#Home Page
+* Upon first visit, Top-commitment Post Habit Request will appear and ask for a response)
 * Respond to a highly rated habit request
 * Search
 * Show biggest categories
 * Navigate to each category page
 
-#(Category page)
+#Category page
 * View all habit requests in this category in a defined order (Number of Commitments?)
 * View number of commitments per Habit Request
 * Select/View a habit request
@@ -33,7 +34,7 @@
 * Track my progress
 * View user level
 * View Settings (Have email notifications, font size, change user icon, deactivate, about ZombieZapper)
-
 * Navigate to previous page
-(Backburner)
+
+#Backburner
 About user description
